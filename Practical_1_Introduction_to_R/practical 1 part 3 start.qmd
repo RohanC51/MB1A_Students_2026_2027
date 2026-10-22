@@ -1,0 +1,14 @@
+---
+title: "Practical_1_Introduction_to_R/prac1_exercises.qmd"
+author: "Rohan Clark"
+---
+```{r}
+sqrt(16)
+round(3.14159)
+round(3.14159, digits = 2)
+seq(1,12,1)
+rep(3,5)
+rep(times=7,x=5)
+
+```
+
