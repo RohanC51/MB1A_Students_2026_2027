@@ -1,0 +1,25 @@
+---
+title: "Practical_1_Introduction_to_R/ukhsa_data_analysis.qmd"
+author: "Rohan"
+editor: visual
+---
+
+```{r}
+library(tidyverse)
+library(gt)
+rhinovirus <- read_csv("data/ukhsa-chart-download-rhinovirus.csv")
+
+gt(head(rhinovirus))
+```
+
+```{r}
+#initiate blank canvas and add arguments
+ggplot(rhinovirus,aes(
+  x = date,
+  y = metric_value
+)) +
+  geom_line(colour = "purple") +
+  xlab("Date") +
+  ylab("rhinovirus positive cases by week") +
+  ggtitle("rhinovirus cases over time")
+```

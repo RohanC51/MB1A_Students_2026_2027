@@ -11,4 +11,58 @@ rep(3,5)
 rep(times=7,x=5)
 
 ```
+```{r}
+sum(3,4)
+x<-12
+print(class(x))
+y<-"words"
+print(class(y))
+z<-TRUE
+print(class(z))
+```
+```{r}
+#creating table
+CX1_treat<-TRUE
+CX2_treat<-FALSE
+CX1_num_cells_before<-5415
+CX2_num_cells_before<-8123
+CX1_num_cells_after<-1432
+CX2_num_cells_after<-7543
+```
+
+```{r}
+#vector
+cell_id_1 <- "CX1"
+cell_id_2 <- "CX2"
+
+treated_1 <- TRUE
+treated_2 <- FALSE
+
+n_before_1 <- 5415
+n_before_2 <- 8123
+
+n_after_1 <- 1432
+n_after_2 <- 7543
+cell_id <- c(cell_id_1, cell_id_2)
+treated <- c(treated_1, treated_2)
+n_before <- c(n_before_1, n_before_2)
+n_after <- c(n_after_1, n_after_2)
+#accessing vectors
+nice_food <- c("cheese", "beans", "potatoes")
+
+print(nice_food[1])
+```
+```{r}
+all_my_pets <- c("dog", "horse", "guinea pig", "chicken", "cat")
+fourth_pet<-(all_my_pets[4])
+print(fourth_pet)
+
+#data frames
+experiemnt_data_frame<-tibble(cell_ID = cell_id,treated = treated, num_cells_before = n_before, num_cells_after = n_after)
+gt(experiemnt_data_frame)
+```
+```{r}
+weather <- read_csv("data/weather_data.csv")
+gt(weather)
+```
 

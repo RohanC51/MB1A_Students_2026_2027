@@ -1,0 +1,27 @@
+---
+title: "Practical 1 part 4"
+author: "Rohan"
+editor: visual
+---
+
+```{r}
+library(tidyverse)
+library(gt)
+```
+
+```{r}
+install.packages("fortunes")
+library(fortunes)
+fortune()
+```
+
+```{r}
+library(tidyverse)
+library(gt)
+```
+
+```{r}
+#vectors
+my_first_vector <- c(1, 5, 9)
+print(my_first_vector)
+```

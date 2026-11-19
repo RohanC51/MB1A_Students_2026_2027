@@ -1,0 +1,18 @@
+---
+title: "Practical 1 part 2 reproducable analysis"
+author: "Rohan Clark"
+---
+```{r}
+sum(180, 83, 57, 110)
+```
+Total number of regionally elevated expression genes in the forebrain
+Pig:
+```{r}
+sum(109, 157, 31, 45)
+```
+Mouse:
+```{r}
+sum(55, 185, 60, 98)
+install.packages("styler")
+```
+Humans have the highest number of genes with regionally elevated expression
