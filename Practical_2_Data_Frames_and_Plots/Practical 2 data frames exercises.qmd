@@ -1,0 +1,27 @@
+---
+title: "Practical_2_Data_Frames_and_Plots/prac2_exercises.qmd"
+editor: visual
+---
+
+```{r}
+#instal packages
+install.packages("maps")
+#load packages in
+library(gt)
+library(tidyverse)
+library(maps)
+```
+
+```{r}
+#read CSV file into R as data frame then view data frame
+bird_breeding_sites <- read_csv("data/breeding_site_locations.csv")
+gt(bird_breeding_sites)
+#view column names
+colnames(bird_breeding_sites)
+#summerise data frame
+glimpse(bird_breeding_sites)
+#number of columns and rows
+print(nrow(bird_breeding_sites))
+print(ncol(bird_breeding_sites))
+print(dim(bird_breeding_sites))
+```

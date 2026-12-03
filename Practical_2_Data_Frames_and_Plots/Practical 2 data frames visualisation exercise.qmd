@@ -1,0 +1,12 @@
+---
+title: "Practical_2_Data_Frames_and_Plots/visualisation_exercise.qmd"
+editor: visual
+---
+
+```{r}
+y<-12
+print(y==12)
+print(y<15)
+print(y>50)
+print(y<=12)
+```
